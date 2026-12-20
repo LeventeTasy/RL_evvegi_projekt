@@ -10,7 +10,7 @@ A feladatot általában akkor tekintik megoldottnak, ha az ágens átlagosan leg
 
 ## Megvalósítás
 
-Két modellt hasonlítottam össze, a DQN-t és a PPo-t, mindkettőt a Stable-Baselines3 könyvtár MlpPolicy megvalósításával. Fontos, hgoy mind a két modellet úgyanúgy teszteltem,
+Két modellt hasonlítottam össze, a DQN-t és a PPO-t, mindkettőt a Stable-Baselines3 könyvtár MlpPolicy megvalósításával. Fontos, hgoy mind a két modellet úgyanúgy teszteltem,
 100 epizódon futtattam őket, ezen epizódok seedjei 1000-től 1099-ig tartottak. Tanítási seed mindekét esetben 42 volt. 
 
 ### DQN
@@ -21,7 +21,7 @@ Tanítás 5 percig tarott.
 
 - Átlagos pont: -23,64
 - Szórás: 22,93
-- Medián: 23,7
+- Medián: -23,7
 - Legjobb epizód: 21,08
 - Legrosszabb epizód: -86,45
 
